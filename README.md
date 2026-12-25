@@ -2,9 +2,34 @@
   <img src="docs/icon-rounded.png" alt="The PS5 Themes icon" width="128">
 </p>
 
-# PS5 Themes (ps5-theme)
+# PS5 Themes (ps5-theme), with firmware 14.xx support
 
-Custom home-screen themes for jailbroken PS5 consoles on firmware 13.60 and
+> **This is a fork of [Blaze414/ps5-theme](https://github.com/Blaze414/ps5-theme).
+> PS5 Themes was created by [Blaze414](https://github.com/Blaze414), and all the
+> credit for it is theirs.** This fork, by
+> [odevnicolas](https://github.com/odevnicolas), only makes it start on firmware
+> 14.00 to 14.42. On firmware 13.60 or below, use
+> [the original](https://github.com/Blaze414/ps5-theme/releases/latest).
+>
+> **What was changed** (December 2026, from the original's 2.05):
+>
+> - Built with a newer [ps5-payload-sdk](https://github.com/ps5-payload-dev/sdk)
+>   (commit `dfcd88c`), which knows the kernels of 14.00, 14.10, 14.20, 14.22,
+>   14.23, 14.40 and 14.42. The original's stops at 13.60, and on newer firmware
+>   the program ends before it starts.
+> - Updates come from this fork's releases, so an update can't put back a
+>   version that doesn't start on 14.xx.
+>
+> **What was tested:** applying a theme on one PS5 with firmware **14.23**. The
+> other 14.xx versions, rest mode, and the rest of the features have **not been
+> tested** on 14.xx yet. Reports are welcome
+> [here](https://github.com/odevnicolas/ps5-theme/issues); please don't report
+> this fork's problems to the original project.
+>
+> **The Themes App isn't part of this fork's releases.** The copy of the plugin
+> inside the original's app doesn't start on 14.xx.
+
+Custom home-screen themes for jailbroken PS5 consoles on firmware 14.42 and
 below, as an [etaHEN](https://github.com/GronedWaffel/etahen-11.00-13.60)
 plugin or a standalone payload. Change the home screen's backgrounds, icons, sounds, fonts and home
 music, keep as many themes as you like, and switch between them from the
@@ -18,7 +43,7 @@ the plugin stops, and the plugin puts your theme back each time etaHEN starts.
 
 ![The theme library](docs/screenshots/library.png)
 
-Version 2.05. Developed and tested on a PS5 with firmware 13.42, both with
+Version 2.05. Developed and tested by Blaze414 on a PS5 with firmware 13.42, both with
 etaHEN 2.5B (unified build) and on its own from PS5 Payload Manager.
 
 > **About the screenshots.** They were taken from the author's own console.
@@ -143,11 +168,12 @@ etaHEN 2.5B (unified build) and on its own from PS5 Payload Manager.
 
 ## Requirements
 
-- A PS5 on firmware 13.60 or below, jailbroken, running etaHEN or any
+- A PS5 on firmware 14.42 or below, jailbroken, running etaHEN or any
   jailbreak with the standard ELF loader (see
   [Running without etaHEN](#running-without-etahen)). Tested on 13.42 with
   [etaHEN 2.5B unified](https://github.com/GronedWaffel/etahen-11.00-13.60/releases/tag/v2.5B-unified.1),
-  which covers 11.00 to 13.60 except 11.40.
+  which covers 11.00 to 13.60 except 11.40. On 14.xx, use `ps5-theme.elf` with
+  an ELF loader on port 9021.
 - A phone or computer on the same network is the easiest way to add files.
   The console's own browser works for applying and switching themes.
 - To build from source: Docker. Nothing else on the host.
@@ -214,7 +240,7 @@ release has both files, which contain the same program:
 
 - **Install it from its repository** (from 1.73 on): in Payload Manager,
   **Settings → Manage Sources**, add
-  `https://raw.githubusercontent.com/Blaze414/ps5-theme/main/pldmgr/repository.json`.
+  `https://raw.githubusercontent.com/odevnicolas/ps5-theme/main/pldmgr/repository.json`.
   PS5 Themes then shows with its logo, version, author and description, and
   each new release appears as an update (see
   [Building](docs/building.md#ps5-payload-managers-repository)).
@@ -329,7 +355,8 @@ the table says where each one is now.
 
 ## Firmware support and known limits
 
-- Built for firmware up to 13.60; tested on 13.42 with etaHEN 2.5B unified.
+- Built for firmware up to 14.42; tested on 13.42 with etaHEN 2.5B unified (by
+  Blaze414), and on 14.23 applying a theme (this fork).
 - On other firmware, the asset list, sandbox views and tile registration are
   all discovered on the console, but they haven't been tried there. If a
   theme doesn't show, leave and re-enter the home screen, or jailbreak again;
@@ -397,6 +424,10 @@ separately.
 
 ## Acknowledgements
 
+**[Blaze414](https://github.com/Blaze414)** created
+[PS5 Themes](https://github.com/Blaze414/ps5-theme); this fork only adds firmware
+14.xx. What follows is Blaze414's own text.
+
 This project stands on the work of people who share what they learn with
 everyone. My deepest gratitude to each of them. Without their work, their
 openness and the time they gave freely, none of this would exist.
@@ -460,6 +491,8 @@ openness and the time they gave freely, none of this would exist.
 ## Licences and trademarks
 
 Copyright (C) 2026 Blaze414
+
+Changes for firmware 14.xx: Copyright (C) 2026 odevnicolas, under the same licence
 
 - **ps5-theme is free software under the GNU General Public License,
   version 3 or (at your option) any later version** (GPL-3.0-or-later). The

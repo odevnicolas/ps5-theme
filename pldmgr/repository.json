@@ -6,16 +6,16 @@
       "id": "ps5-theme",
       "name": "PS5 Themes",
       "filename": "ps5-theme.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
+      "url": "https://github.com/odevnicolas/ps5-theme/releases/download/v2.05/ps5-theme.elf",
       "description": "Custom home-screen themes: backgrounds, icons, sounds, fonts and home music, as read-only overlays that never write the system. Manage them from the Themes tile, or from a phone or computer at http://<console>:8095.",
       "version": "v2.05",
-      "last_update": "2026-12-17",
+      "last_update": "2026-12-25",
       "category": "Customization",
-      "checksum": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66",
+      "checksum": "8967502481be5e35761ffccd74630cb033d73d0d6dd240cdd1007ba3dec582d6",
       "author": "Blaze414",
       "icon_key": "ps5-theme",
-      "details_url": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/README.md",
-      "source": "https://github.com/Blaze414/ps5-theme"
+      "details_url": "https://raw.githubusercontent.com/odevnicolas/ps5-theme/main/README.md",
+      "source": "https://github.com/odevnicolas/ps5-theme"
     }
   ]
 }

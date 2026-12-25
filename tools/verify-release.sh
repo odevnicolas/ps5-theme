@@ -8,7 +8,7 @@
 # docs/building.md#reproducible-builds.
 set -euo pipefail
 tag=${1:?usage: tools/verify-release.sh <tag, such as v1.80>}
-repo=${PS5THEME_REPO:-Blaze414/ps5-theme}
+repo=${PS5THEME_REPO:-odevnicolas/ps5-theme}
 cd "$(dirname "$0")/.."
 
 work=$(mktemp -d)

@@ -491,7 +491,7 @@ updates itself:
   isn't a draft or a pre-release and its tag is a version (`v2.04`). From it,
   `ps5-theme.elf` (required) and `PS5ThemesApp-<version>.zip` (optional),
   each only if GitHub lists it as uploaded, gives its SHA-256, and names it
-  at `https://github.com/Blaze414/ps5-theme/releases/download/<tag>/<name>`.
+  at `https://github.com/odevnicolas/ps5-theme/releases/download/<tag>/<name>`.
   Each field of GitHub's answer is read only where it belongs: a `name` in
   an uploader, or a tag written in the release notes, is never taken.
 - **What is checked.** The download must match the size and SHA-256 GitHub

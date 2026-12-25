@@ -35,11 +35,11 @@ ABOUT = {
     "description": ("Custom home-screen themes: backgrounds, icons, sounds, fonts and home music, as read-only "
                     "overlays that never write the system. Manage them from the Themes tile, or from a phone or "
                     "computer at http://<console>:8095."),
-    "homepage": "https://github.com/Blaze414/ps5-theme",
+    "homepage": "https://github.com/odevnicolas/ps5-theme",
     "license": "GPL-3.0-or-later",
     "category": "Customization",
 }
-RELEASES = "https://github.com/Blaze414/ps5-theme/releases/download"
+RELEASES = "https://github.com/odevnicolas/ps5-theme/releases/download"
 
 
 def about(title_id, version):
@@ -111,7 +111,7 @@ def repo(path, title_id, version, outdir, date):
         "checksum": hashlib.sha256(elf).hexdigest(),
         "author": ABOUT["author"],
         "icon_key": ABOUT["id"],
-        "details_url": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/README.md",
+        "details_url": "https://raw.githubusercontent.com/odevnicolas/ps5-theme/main/README.md",
         "source": ABOUT["homepage"],
     }
     os.makedirs(outdir, exist_ok=True)

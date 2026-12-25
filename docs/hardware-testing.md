@@ -17,7 +17,7 @@ documentation.
 
 ## Before you start
 
-- A jailbroken PS5 on firmware 13.60 or lower, with etaHEN or PS5 Payload Manager.
+- A jailbroken PS5 on firmware 14.42 or lower, with etaHEN, PS5 Payload Manager or another ELF loader.
 - A phone or computer on the same network, to open the manager.
 - 15 minutes, and the console's power button within reach.
 - The release's files, checked against the checksums in its notes (or rebuilt yourself: see
@@ -106,6 +106,7 @@ would be the first result of its kind:
 
 | What | Why it matters |
 |---|---|
+| Firmware 14.00, 14.10, 14.20, 14.22, 14.40 or 14.42 | This fork is built for them, but only 14.23 has been tried, and there only applying a theme |
 | Firmware 13.00, 13.20 or 13.60 | The plugin is built for up to 13.60; the interface's folders and its sandboxes may differ |
 | Firmware 12.xx or 11.xx | The overlays, the home screen's sandbox and the tile's registration are found on the console, but not tried there |
 | A PS5 Pro, a Slim, or a Digital Edition | Same software, different hardware: rest mode and storage may behave differently |

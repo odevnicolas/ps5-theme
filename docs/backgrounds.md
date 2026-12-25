@@ -81,7 +81,7 @@ background is shown, with a switch. On 13.42:
 
 ## What it needs
 
-- **Console:** a jailbroken PS5 on firmware 13.60 or below with this plugin.
+- **Console:** a jailbroken PS5 on firmware 14.42 or below with this plugin.
   Tested on 13.42.
 - **A picture** the browser can open: JPEG, PNG, WebP and so on. Any size: it
   is fitted to each background. For the sharpest result, use 3840 by 2160 (4K,

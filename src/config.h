@@ -27,7 +27,7 @@
 
 /* Updates from the project's releases on GitHub (software.c), and its Themes App, which they may update too: only
    where the console's homebrew loaders install it (fsguard.c's one write outside the plugin's folders). */
-#define RELEASES_REPO   "Blaze414/ps5-theme"
+#define RELEASES_REPO   "odevnicolas/ps5-theme"
 #define APP_TITLE_ID    "PPSA97103"
 #define APP_HOME        "/data/homebrew"
 #define APP_FOLDER      APP_HOME "/" APP_TITLE_ID

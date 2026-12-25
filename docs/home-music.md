@@ -121,7 +121,7 @@ the manager puts the songs together into it.
 
 ## What it needs
 
-- **Console:** a jailbroken PS5 on firmware 13.60 or below with this plugin.
+- **Console:** a jailbroken PS5 on firmware 14.42 or below with this plugin.
   Tested on 13.42.
 - **A browser that can play the file:** current Chrome, Edge, Firefox or
   Safari. The converting runs in the browser, not on the console.

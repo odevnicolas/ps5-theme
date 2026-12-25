@@ -141,7 +141,7 @@ they are the same on every device you edit it from and go with an export.
 
 ## What it needs
 
-- **Console:** a jailbroken PS5 on firmware 13.60 or below, with this plugin
+- **Console:** a jailbroken PS5 on firmware 14.42 or below, with this plugin
   at **version 1.56 or later** (earlier versions don't know the folder).
   Tested on 13.42 with etaHEN 2.5B and with PS5 Payload Manager (the plugin
   or the standalone `ps5-theme.elf`); the textures' formats on other firmware
